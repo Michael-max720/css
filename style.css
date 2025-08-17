@@ -1,0 +1,142 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Helvetica Neue", Arial, sans-serif;
+}
+header {
+    color:aqua;
+    background-color: black;
+    padding:20px;
+    text-align:center;
+    font-size : 24px;
+    font-weight: bold;
+    border:5px solid goldenrod;
+    margin:10px;
+}
+    .h1,h2,h3 {
+        color:aqua;
+        text-align: center;
+    }
+    p {
+        color: black;
+        text-align: center;
+        font-size: 16px;    
+    }
+    body{
+        background-color: #f4f4f4;
+        color: blacks;
+        line-height: 1.6;   
+        font-size: 16px;
+    }
+    nav{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        background-color:whitesmoke ;
+        border:none;
+        border-radius: 90px;
+        padding: 10px 20px;
+    }
+    nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+    }nav ul li{
+        display: inline;
+        margin: 0 10px;
+        padding: 10px 15px;
+    }
+    nav a {
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+    }
+    .contact {
+        color: black;
+        padding: 20px;
+        text-align: right;
+        margin: 20px auto;
+    
+    }
+    main{
+        color:black;
+        padding:10px 20px;
+        margin:15px;
+        background-color:aqua;
+        border-radius: 5px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.1); 
+    }
+    .main-content {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+    }
+article {
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.intro{
+    text-align: center;
+    margin-bottom: 20px;
+}
+.collection{
+    background-color:lightsteelblue;
+    padding: 20px;
+    border-radius: 5px; 
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.collection-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}   
+.collection-item1, .collection-item2 {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex: 1 1 calc(33.333% - 40px);
+    min-width: 300px;
+}   
+footer {
+    background-color: black;
+    color: wheat;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    margin-top: 20px;
+}
+.footer p {
+    margin: 0;
+    font-size: 14px;
+}   
+footer a {
+    color: wheat;
+    text-decoration: none;
+}  
+social-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+.newsletter {
+    background-color: #f4f4f4;
+    padding: 20px;
+    border-radius: 5px;
+    text-align: center;
+    margin-top: 20px;
+}
+.copyright {
+    color: #777;
+    font-size: 14px;
+    margin-top: 10px;
+}
